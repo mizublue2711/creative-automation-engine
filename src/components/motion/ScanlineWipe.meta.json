@@ -1,0 +1,20 @@
+{
+  "id": "motion.ScanlineWipe",
+  "domain": "motion",
+  "category": "primitives",
+  "slug": "ScanlineWipe",
+  "version": "1.0.0",
+  "tier": "tier-1-universal",
+  "hasProgressProp": true,
+  "styling": {
+    "cssVariables": [
+      "--cap-accent-cyan",
+      "--cap-bg-void"
+    ]
+  },
+  "capabilities": {
+    "zeroGsap": true,
+    "zeroBrandIp": true,
+    "deterministic": true
+  }
+}

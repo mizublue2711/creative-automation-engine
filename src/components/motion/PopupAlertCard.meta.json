@@ -1,0 +1,22 @@
+{
+  "id": "motion.PopupAlertCard",
+  "domain": "motion",
+  "category": "primitives",
+  "slug": "PopupAlertCard",
+  "version": "1.0.0",
+  "tier": "tier-1-universal",
+  "hasProgressProp": true,
+  "styling": {
+    "cssVariables": [
+      "--cap-accent-cyan",
+      "--cap-bg-surface",
+      "--cap-text-primary",
+      "--cap-radius-md"
+    ]
+  },
+  "capabilities": {
+    "zeroGsap": true,
+    "zeroBrandIp": true,
+    "deterministic": true
+  }
+}

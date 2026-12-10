@@ -1,0 +1,22 @@
+{
+  "id": "motion.StoreBadges",
+  "domain": "motion",
+  "category": "outro",
+  "slug": "StoreBadges",
+  "version": "1.0.0",
+  "tier": "tier-1-universal",
+  "hasProgressProp": true,
+  "styling": {
+    "cssVariables": [
+      "--cap-accent-cyan",
+      "--cap-text-primary",
+      "--cap-font-display",
+      "--cap-radius-lg"
+    ]
+  },
+  "capabilities": {
+    "zeroGsap": true,
+    "zeroBrandIp": true,
+    "deterministic": true
+  }
+}

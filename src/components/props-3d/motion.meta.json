@@ -1,0 +1,24 @@
+{
+  "id": "themes.motion",
+  "domain": "themes",
+  "category": "general",
+  "slug": "motion",
+  "version": "1.0.0",
+  "tier": "tier-1-universal",
+  "hasProgressProp": false,
+  "styling": {
+    "cssVariables": [
+      "--cap-transition-snappy",
+      "--cap-transition-smooth",
+      "--cap-transition-bouncy",
+      "--cap-ease-out-cubic",
+      "--cap-ease-in-out-cubic"
+    ]
+  },
+  "capabilities": {
+    "zeroGsap": true,
+    "zeroBrandIp": true,
+    "deterministic": true,
+    "multiRatioReady": true
+  }
+}

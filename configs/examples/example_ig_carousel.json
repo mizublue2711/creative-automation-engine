@@ -1,0 +1,63 @@
+{
+  "width": 1080,
+  "height": 1350,
+  "slides": [
+    {
+      "id": "slide-1",
+      "type": "cover",
+      "brandName": "Creative Engine",
+      "headline": "Cover Headline",
+      "heroImageUrl": "raw_ai/cover.png",
+      "ctaText": "Swipe"
+    },
+    {
+      "id": "slide-2",
+      "type": "outfit",
+      "outfitIndex": 1,
+      "headline": "Look 1",
+      "outfitName": "Look 1",
+      "beforeImageUrl": "raw_ai/before.png",
+      "afterImageUrl": "raw_ai/after_1.png",
+      "promptSnippet": "Editorial look 1"
+    },
+    {
+      "id": "slide-3",
+      "type": "outfit",
+      "outfitIndex": 2,
+      "headline": "Look 2",
+      "outfitName": "Look 2",
+      "beforeImageUrl": "raw_ai/before.png",
+      "afterImageUrl": "raw_ai/after_2.png",
+      "promptSnippet": "Editorial look 2"
+    },
+    {
+      "id": "slide-4",
+      "type": "outfit",
+      "outfitIndex": 3,
+      "headline": "Look 3",
+      "outfitName": "Look 3",
+      "beforeImageUrl": "raw_ai/before.png",
+      "afterImageUrl": "raw_ai/after_3.png",
+      "promptSnippet": "Editorial look 3"
+    },
+    {
+      "id": "slide-5",
+      "type": "outfit",
+      "outfitIndex": 4,
+      "headline": "Look 4",
+      "outfitName": "Look 4",
+      "beforeImageUrl": "raw_ai/before.png",
+      "afterImageUrl": "raw_ai/after_4.png",
+      "promptSnippet": "Editorial look 4"
+    },
+    {
+      "id": "slide-6",
+      "type": "outro",
+      "brandName": "Creative Engine",
+      "headline": "Try Now",
+      "tagline": "AI STUDIO",
+      "ctaHeadline": "Download Today",
+      "brandLogoUrl": "brand/logo.png"
+    }
+  ]
+}

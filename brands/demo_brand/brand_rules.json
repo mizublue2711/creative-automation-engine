@@ -1,0 +1,7 @@
+{
+  "brandName": "Demo Brand",
+  "forbiddenPhrases": [],
+  "requireIsolatedGarments": false,
+  "characterRefLocks": [],
+  "scriptFilesToScan": []
+}

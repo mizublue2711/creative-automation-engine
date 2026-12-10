@@ -1,0 +1,22 @@
+{
+  "id": "motion.TouchRippleButton",
+  "domain": "motion",
+  "category": "primitives",
+  "slug": "TouchRippleButton",
+  "version": "1.0.0",
+  "tier": "tier-1-universal",
+  "hasProgressProp": true,
+  "styling": {
+    "cssVariables": [
+      "--cap-accent-cyan",
+      "--cap-bg-elevated",
+      "--cap-text-primary",
+      "--cap-radius-md"
+    ]
+  },
+  "capabilities": {
+    "zeroGsap": true,
+    "zeroBrandIp": true,
+    "deterministic": true
+  }
+}

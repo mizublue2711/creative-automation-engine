@@ -1,0 +1,28 @@
+{
+  "specs": {
+    "brandId": "demo_brand",
+    "brandName": "Demo Brand",
+    "aspectRatio": "9:16",
+    "fps": 30,
+    "durationInFrames": 690
+  },
+  "characters": {},
+  "acts": [
+    {
+      "actId": "act_1_hook",
+      "shots": []
+    },
+    {
+      "actId": "act_2_workflow",
+      "shots": []
+    },
+    {
+      "actId": "act_3_lookbook",
+      "shots": []
+    },
+    {
+      "actId": "act_4_outro",
+      "shots": []
+    }
+  ]
+}

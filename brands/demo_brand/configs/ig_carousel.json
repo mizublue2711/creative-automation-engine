@@ -1,0 +1,67 @@
+{
+  "width": 1080,
+  "height": 1350,
+  "slides": [
+    {
+      "id": "slide-1",
+      "type": "cover",
+      "brandName": "Demo Brand",
+      "headline": "Demo Brand Collection",
+      "heroImageUrl": "brands/demo_brand/assets/cover.png",
+      "ctaText": "Swipe"
+    },
+    {
+      "id": "slide-2",
+      "type": "outfit",
+      "brandName": "Demo Brand",
+      "outfitIndex": 1,
+      "headline": "Look 1",
+      "outfitName": "Look 1",
+      "beforeImageUrl": "brands/demo_brand/assets/before.png",
+      "afterImageUrl": "brands/demo_brand/assets/after_1.png",
+      "promptSnippet": "Editorial look 1"
+    },
+    {
+      "id": "slide-3",
+      "type": "outfit",
+      "brandName": "Demo Brand",
+      "outfitIndex": 2,
+      "headline": "Look 2",
+      "outfitName": "Look 2",
+      "beforeImageUrl": "brands/demo_brand/assets/before.png",
+      "afterImageUrl": "brands/demo_brand/assets/after_2.png",
+      "promptSnippet": "Editorial look 2"
+    },
+    {
+      "id": "slide-4",
+      "type": "outfit",
+      "brandName": "Demo Brand",
+      "outfitIndex": 3,
+      "headline": "Look 3",
+      "outfitName": "Look 3",
+      "beforeImageUrl": "brands/demo_brand/assets/before.png",
+      "afterImageUrl": "brands/demo_brand/assets/after_3.png",
+      "promptSnippet": "Editorial look 3"
+    },
+    {
+      "id": "slide-5",
+      "type": "outfit",
+      "brandName": "Demo Brand",
+      "outfitIndex": 4,
+      "headline": "Look 4",
+      "outfitName": "Look 4",
+      "beforeImageUrl": "brands/demo_brand/assets/before.png",
+      "afterImageUrl": "brands/demo_brand/assets/after_4.png",
+      "promptSnippet": "Editorial look 4"
+    },
+    {
+      "id": "slide-6",
+      "type": "outro",
+      "brandName": "Demo Brand",
+      "headline": "Try Now",
+      "tagline": "AI STUDIO",
+      "ctaHeadline": "Explore Demo Brand",
+      "brandLogoUrl": "brands/demo_brand/assets/logo.png"
+    }
+  ]
+}

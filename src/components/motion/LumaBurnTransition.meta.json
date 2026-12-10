@@ -1,0 +1,20 @@
+{
+  "id": "motion.LumaBurnTransition",
+  "domain": "motion",
+  "category": "typography-effects",
+  "slug": "LumaBurnTransition",
+  "version": "1.0.0",
+  "tier": "tier-1-universal",
+  "hasProgressProp": true,
+  "styling": {
+    "cssVariables": [
+      "--cap-accent-amber",
+      "--cap-accent-cyan"
+    ]
+  },
+  "capabilities": {
+    "zeroGsap": true,
+    "zeroBrandIp": true,
+    "deterministic": true
+  }
+}

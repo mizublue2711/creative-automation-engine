@@ -1,0 +1,19 @@
+{
+  "width": 3840,
+  "height": 1646,
+  "variant": "editorial",
+  "brandName": "Demo Brand",
+  "title": "Demo Brand Studio",
+  "subtitle": "Deterministic Multi-Ratio Ad & Graphic Pipeline",
+  "brandColor": "#5322FF",
+  "phoneLabels": [
+    "Feature 1",
+    "Demo Brand",
+    "Feature 3"
+  ],
+  "featureBadges": [
+    "AI Video",
+    "AI Lighting",
+    "Batch Export"
+  ]
+}

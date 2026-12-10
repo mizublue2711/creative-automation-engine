@@ -1,0 +1,40 @@
+{
+  "id": "themes.colors",
+  "domain": "themes",
+  "category": "general",
+  "slug": "colors",
+  "version": "1.0.0",
+  "tier": "tier-1-universal",
+  "hasProgressProp": false,
+  "styling": {
+    "cssVariables": [
+      "--cap-bg-void",
+      "--cap-bg-surface",
+      "--cap-bg-elevated",
+      "--cap-text-primary",
+      "--cap-text-secondary",
+      "--cap-border-subtle",
+      "--cap-accent-primary",
+      "--cap-accent-secondary",
+      "--cap-status-success",
+      "--cap-status-warning",
+      "--cap-status-danger",
+      "--cap-font-display",
+      "--cap-font-body",
+      "--cap-font-mono",
+      "--cap-letter-spacing-tight",
+      "--cap-letter-spacing-mono",
+      "--cap-radius-none",
+      "--cap-radius-sm",
+      "--cap-radius-md",
+      "--cap-radius-lg",
+      "--cap-radius-pill"
+    ]
+  },
+  "capabilities": {
+    "zeroGsap": true,
+    "zeroBrandIp": true,
+    "deterministic": true,
+    "multiRatioReady": true
+  }
+}

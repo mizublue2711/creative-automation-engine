@@ -1,0 +1,23 @@
+{
+  "id": "motion.safeZones",
+  "domain": "motion",
+  "category": "general",
+  "slug": "safeZones",
+  "version": "1.0.0",
+  "tier": "tier-1-universal",
+  "hasProgressProp": false,
+  "styling": {
+    "cssVariables": [
+      "--cap-safezone-top",
+      "--cap-safezone-right",
+      "--cap-safezone-bottom",
+      "--cap-safezone-left"
+    ]
+  },
+  "capabilities": {
+    "zeroGsap": true,
+    "zeroBrandIp": true,
+    "deterministic": true,
+    "multiRatioReady": true
+  }
+}

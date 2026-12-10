@@ -1,0 +1,87 @@
+{
+  "id": "ExampleCommercial-9x16",
+  "brandName": "Creative Engine",
+  "seasonalTheme": "none",
+  "aspectRatio": "9:16",
+  "fps": 30,
+  "durationInFrames": 690,
+  "brandColor": "#5322FF",
+  "subtitles": [
+    {
+      "startFrame": 0,
+      "endFrame": 90,
+      "text": "Example subtitle cue"
+    }
+  ],
+  "hook": {
+    "type": "ugc_talking",
+    "emmaHookVideoUrl": "flow_plates/example_hook.mp4",
+    "averyEnterVideoUrl": "flow_plates/example_enter.mp4",
+    "cutFrame": 68,
+    "alertCard": {
+      "title": "Example Alert",
+      "message": "Replace with campaign copy",
+      "metricValue": "100%",
+      "badgeText": "ALERT"
+    },
+    "marqueeText": "CREATIVE AUTOMATION ENGINE",
+    "audioUrl": "sfx/example_vo.mp3",
+    "plateMuted": true
+  },
+  "workflow": {
+    "bedroomSnapVideoUrl": "flow_plates/example_snap.mp4",
+    "tapLogoVideoUrl": "flow_plates/example_tap.mp4",
+    "cutFrame": 64,
+    "shutterFlashFrame": 42,
+    "tapButtonLabel": "TRY NOW",
+    "selectedTemplateName": "Example Template",
+    "tapImpactFrame": 22,
+    "tapNormX": 0.5,
+    "tapNormY": 0.5,
+    "zoomStartFrame": 90,
+    "plateMuted": true
+  },
+  "lookbook": {
+    "observingCanvasVideoUrl": "flow_plates/example_canvas.mp4",
+    "baseSnapshotUrl": "flow_plates/example_snapshot.png",
+    "acceptButtonLabel": "ACCEPT",
+    "bodyType": "standard",
+    "items": [
+      {
+        "outfitName": "Look 1",
+        "plateUrl": "flow_plates/look_1.png",
+        "poseDescription": "Front pose",
+        "subtitleText": "Look 1"
+      },
+      {
+        "outfitName": "Look 2",
+        "plateUrl": "flow_plates/look_2.png",
+        "poseDescription": "Side pose",
+        "subtitleText": "Look 2"
+      },
+      {
+        "outfitName": "Look 3",
+        "plateUrl": "flow_plates/look_3.png",
+        "poseDescription": "Walk pose",
+        "subtitleText": "Look 3"
+      },
+      {
+        "outfitName": "Look 4",
+        "plateUrl": "flow_plates/look_4.png",
+        "poseDescription": "Hero pose",
+        "subtitleText": "Look 4"
+      }
+    ],
+    "plateMuted": true
+  },
+  "outro": {
+    "dinerVideoUrl": "flow_plates/example_outro.mp4",
+    "appName": "Creative Engine",
+    "tagline": "AI STUDIO",
+    "appIconUrl": "brand/icon.png",
+    "overlayOpacity": 0.8,
+    "overlayStartFrame": 24,
+    "brandColor": "#5322FF",
+    "plateMuted": true
+  }
+}

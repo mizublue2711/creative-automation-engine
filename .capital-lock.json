@@ -1,0 +1,247 @@
+{
+  "version": "1.0.0",
+  "items": {
+    "3d.MannequinDepthCard25D": {
+      "id": "3d.MannequinDepthCard25D",
+      "domain": "3d",
+      "slug": "MannequinDepthCard25D",
+      "adapter": "remotion-5tier",
+      "file": "src/components/props-3d/MannequinDepthCard25D.tsx",
+      "installedPath": "src/components/props-3d/MannequinDepthCard25D.tsx",
+      "metaFile": "src/components/props-3d/MannequinDepthCard25D.meta.json",
+      "sha256": "bde22caed354b768fce26a82176d0efbf90bc89a96a40dec7f39cb7a56aeaf5f",
+      "updatedAt": "2026-12-08T08:59:53.604Z"
+    },
+    "motion.safeZones": {
+      "id": "motion.safeZones",
+      "domain": "motion",
+      "slug": "safeZones",
+      "adapter": "remotion-5tier",
+      "file": "src/components/motion/safeZones.ts",
+      "installedPath": "src/components/motion/safeZones.ts",
+      "metaFile": "src/components/motion/safeZones.meta.json",
+      "sha256": "1bca38ec00eb409c9f7be8c8825838a600634538f643d44d066274f64283013a",
+      "updatedAt": "2026-12-08T09:59:28.346Z"
+    },
+    "themes.colors": {
+      "id": "themes.colors",
+      "domain": "themes",
+      "slug": "colors",
+      "adapter": "remotion-5tier",
+      "file": "src/components/props-3d/colors.ts",
+      "installedPath": "src/components/props-3d/colors.ts",
+      "metaFile": "src/components/props-3d/colors.meta.json",
+      "sha256": "754f342fdeaef0b33a939fa56d837cad9d694e17d909fa2bce4daa7f0a836442",
+      "updatedAt": "2026-12-08T09:59:28.391Z"
+    },
+    "themes.motion": {
+      "id": "themes.motion",
+      "domain": "themes",
+      "slug": "motion",
+      "adapter": "remotion-5tier",
+      "file": "src/components/props-3d/motion.ts",
+      "installedPath": "src/components/props-3d/motion.ts",
+      "metaFile": "src/components/props-3d/motion.meta.json",
+      "sha256": "8ac3bf7f3aafae9379ac853ce6a0a632982abac52125bc92ba2f302fdbda0c34",
+      "updatedAt": "2026-12-08T09:59:28.435Z"
+    },
+    "motion.MarqueeTicker": {
+      "id": "motion.MarqueeTicker",
+      "domain": "motion",
+      "slug": "MarqueeTicker",
+      "adapter": "remotion-5tier",
+      "file": "src/components/motion/MarqueeTicker.tsx",
+      "installedPath": "src/components/motion/MarqueeTicker.tsx",
+      "metaFile": null,
+      "sha256": "4e2ef28a7947aa63c3ceab87175cc634591760475732d362ed194e55c671761c",
+      "updatedAt": "2026-12-08T09:59:28.478Z"
+    },
+    "3d.PhoneDevice3DStage": {
+      "id": "3d.PhoneDevice3DStage",
+      "domain": "3d",
+      "slug": "PhoneDevice3DStage",
+      "adapter": "remotion-5tier",
+      "file": "src/components/props-3d/PhoneDevice3DStage.tsx",
+      "installedPath": "src/components/props-3d/PhoneDevice3DStage.tsx",
+      "metaFile": "src/components/props-3d/PhoneDevice3DStage.meta.json",
+      "sha256": "80d66054a3fc4c6f97d1f43797c1c1eb86cff4690d894b30a882820cbca1ceb9",
+      "updatedAt": "2026-12-08T09:59:28.525Z"
+    },
+    "motion.PropPhoneScreenUI": {
+      "id": "motion.PropPhoneScreenUI",
+      "domain": "motion",
+      "slug": "PropPhoneScreenUI",
+      "adapter": "remotion-5tier",
+      "file": "src/components/motion/PropPhoneScreenUI.tsx",
+      "installedPath": "src/components/motion/PropPhoneScreenUI.tsx",
+      "metaFile": null,
+      "sha256": "c4fe3e29331cb002e6c80a03b7985f7d327e683f2c5efd3db135a1aa11518aca",
+      "updatedAt": "2026-12-08T09:59:28.567Z"
+    },
+    "motion.AppMockup3D": {
+      "id": "motion.AppMockup3D",
+      "domain": "motion",
+      "slug": "AppMockup3D",
+      "adapter": "remotion-5tier",
+      "file": "src/components/motion/AppMockup3D.tsx",
+      "installedPath": "src/components/motion/AppMockup3D.tsx",
+      "metaFile": null,
+      "sha256": "fe77aaf9ba04d31bf244eb04fa749fcc08fcc7b31296184260d0fd67eb665bc6",
+      "updatedAt": "2026-12-08T09:59:28.610Z"
+    },
+    "motion.SpringBurstWrapper": {
+      "id": "motion.SpringBurstWrapper",
+      "domain": "motion",
+      "slug": "SpringBurstWrapper",
+      "adapter": "remotion-5tier",
+      "file": "src/components/motion/SpringBurstWrapper.tsx",
+      "installedPath": "src/components/motion/SpringBurstWrapper.tsx",
+      "metaFile": null,
+      "sha256": "ca6f36b1660c10f745ec4e1b49e531c719b660449cd1b9b35e4b6723c6b79236",
+      "updatedAt": "2026-12-08T09:59:28.654Z"
+    },
+    "motion.CyberneticHUDLayer": {
+      "id": "motion.CyberneticHUDLayer",
+      "domain": "motion",
+      "slug": "CyberneticHUDLayer",
+      "adapter": "remotion-5tier",
+      "file": "src/components/motion/CyberneticHUDLayer.tsx",
+      "installedPath": "src/components/motion/CyberneticHUDLayer.tsx",
+      "metaFile": null,
+      "sha256": "0cbdb095ab70340781cdf7b20f1e4a48b6c9ee5515f080fee399a9159f5e8490",
+      "updatedAt": "2026-12-08T09:59:28.699Z"
+    },
+    "motion.SwissGridHUD": {
+      "id": "motion.SwissGridHUD",
+      "domain": "motion",
+      "slug": "SwissGridHUD",
+      "adapter": "remotion-5tier",
+      "file": "src/components/motion/SwissGridHUD.tsx",
+      "installedPath": "src/components/motion/SwissGridHUD.tsx",
+      "metaFile": null,
+      "sha256": "22a52126ceadde674958d1ff75349648a18692182864bed0c488fae9f96a46b1",
+      "updatedAt": "2026-12-08T09:59:28.743Z"
+    },
+    "motion.TextAsMask": {
+      "id": "motion.TextAsMask",
+      "domain": "motion",
+      "slug": "TextAsMask",
+      "adapter": "remotion-5tier",
+      "file": "src/components/motion/TextAsMask.tsx",
+      "installedPath": "src/components/motion/TextAsMask.tsx",
+      "metaFile": "src/components/motion/TextAsMask.meta.json",
+      "sha256": "fc475e8cc07bfe060d8c3dd87fe679cadc5d62bce06ed115ba7eec301906f291",
+      "updatedAt": "2026-12-08T09:59:28.789Z"
+    },
+    "motion.BlurZoomTransition": {
+      "id": "motion.BlurZoomTransition",
+      "domain": "motion",
+      "slug": "BlurZoomTransition",
+      "adapter": "remotion-5tier",
+      "file": "src/components/motion/BlurZoomTransition.tsx",
+      "installedPath": "src/components/motion/BlurZoomTransition.tsx",
+      "metaFile": "src/components/motion/BlurZoomTransition.meta.json",
+      "sha256": "b4022c52b52a5755973519b3ddc4748060d3c512be39c7a9fbfff7ebe7c01894",
+      "updatedAt": "2026-12-08T09:59:28.832Z"
+    },
+    "motion.LumaBurnTransition": {
+      "id": "motion.LumaBurnTransition",
+      "domain": "motion",
+      "slug": "LumaBurnTransition",
+      "adapter": "remotion-5tier",
+      "file": "src/components/motion/LumaBurnTransition.tsx",
+      "installedPath": "src/components/motion/LumaBurnTransition.tsx",
+      "metaFile": "src/components/motion/LumaBurnTransition.meta.json",
+      "sha256": "51332e3aeea078c8f396203abb9d92215589cf3b3328c2db360bb75de9384aba",
+      "updatedAt": "2026-12-08T09:59:28.876Z"
+    },
+    "motion.SpotlightSweep": {
+      "id": "motion.SpotlightSweep",
+      "domain": "motion",
+      "slug": "SpotlightSweep",
+      "adapter": "remotion-5tier",
+      "file": "src/components/motion/SpotlightSweep.tsx",
+      "installedPath": "src/components/motion/SpotlightSweep.tsx",
+      "metaFile": "src/components/motion/SpotlightSweep.meta.json",
+      "sha256": "fb6a8268dee157b12a3526e8408f23b3124ac51ba882db47c06be0dde34e2015",
+      "updatedAt": "2026-12-08T09:59:28.921Z"
+    },
+    "motion.DynamicSubtitle": {
+      "id": "motion.DynamicSubtitle",
+      "domain": "motion",
+      "slug": "DynamicSubtitle",
+      "adapter": "remotion-5tier",
+      "file": "src/components/motion/DynamicSubtitle.tsx",
+      "installedPath": "src/components/motion/DynamicSubtitle.tsx",
+      "metaFile": "src/components/motion/DynamicSubtitle.meta.json",
+      "sha256": "b99bd939e37740ac3b0703f615321b735e6c271dd493f9f13f9bde4104cbfb55",
+      "updatedAt": "2026-12-08T09:59:36.810Z"
+    },
+    "motion.PopupAlertCard": {
+      "id": "motion.PopupAlertCard",
+      "domain": "motion",
+      "slug": "PopupAlertCard",
+      "adapter": "remotion-5tier",
+      "file": "src/components/motion/PopupAlertCard.tsx",
+      "installedPath": "src/components/motion/PopupAlertCard.tsx",
+      "metaFile": "src/components/motion/PopupAlertCard.meta.json",
+      "sha256": "633516949ced9a5914fb07213783c6ec15ba5cc2eca20f9e140d3cb9ae30c0f9",
+      "updatedAt": "2026-12-08T09:59:36.859Z"
+    },
+    "motion.TouchRippleButton": {
+      "id": "motion.TouchRippleButton",
+      "domain": "motion",
+      "slug": "TouchRippleButton",
+      "adapter": "remotion-5tier",
+      "file": "src/components/motion/TouchRippleButton.tsx",
+      "installedPath": "src/components/motion/TouchRippleButton.tsx",
+      "metaFile": "src/components/motion/TouchRippleButton.meta.json",
+      "sha256": "b117f8a46ede7c7beb4f17829f2d7a710e400409ed70cfb832830c2acce0eaf4",
+      "updatedAt": "2026-12-08T09:59:36.909Z"
+    },
+    "motion.HandheldShake": {
+      "id": "motion.HandheldShake",
+      "domain": "motion",
+      "slug": "HandheldShake",
+      "adapter": "remotion-5tier",
+      "file": "src/components/motion/HandheldShake.tsx",
+      "installedPath": "src/components/motion/HandheldShake.tsx",
+      "metaFile": "src/components/motion/HandheldShake.meta.json",
+      "sha256": "3571f196f7ba96f16f104f6757486f44be3e4e7b397e2b7f2118eec4e8df7382",
+      "updatedAt": "2026-12-08T09:59:36.957Z"
+    },
+    "motion.ShutterFlash": {
+      "id": "motion.ShutterFlash",
+      "domain": "motion",
+      "slug": "ShutterFlash",
+      "adapter": "remotion-5tier",
+      "file": "src/components/motion/ShutterFlash.tsx",
+      "installedPath": "src/components/motion/ShutterFlash.tsx",
+      "metaFile": "src/components/motion/ShutterFlash.meta.json",
+      "sha256": "89d5bb20beece664b42f31411be545f299def359b45553f78f993a9f434a770e",
+      "updatedAt": "2026-12-08T09:59:37.005Z"
+    },
+    "motion.ScanlineWipe": {
+      "id": "motion.ScanlineWipe",
+      "domain": "motion",
+      "slug": "ScanlineWipe",
+      "adapter": "remotion-5tier",
+      "file": "src/components/motion/ScanlineWipe.tsx",
+      "installedPath": "src/components/motion/ScanlineWipe.tsx",
+      "metaFile": "src/components/motion/ScanlineWipe.meta.json",
+      "sha256": "f984d37386d7372e910b6a15e3d72752c961842fc9426040a77fef07d5311941",
+      "updatedAt": "2026-12-08T09:59:37.053Z"
+    },
+    "motion.StoreBadges": {
+      "id": "motion.StoreBadges",
+      "domain": "motion",
+      "slug": "StoreBadges",
+      "adapter": "remotion-5tier",
+      "file": "src/components/motion/StoreBadges.tsx",
+      "installedPath": "src/components/motion/StoreBadges.tsx",
+      "metaFile": "src/components/motion/StoreBadges.meta.json",
+      "sha256": "4795c68bb5bcf28ce7272651f225f66815ee6c52434811fb05beb94973380742",
+      "updatedAt": "2026-12-08T09:59:37.102Z"
+    }
+  }
+}

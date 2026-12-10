@@ -1,0 +1,19 @@
+{
+  "id": "motion.ShutterFlash",
+  "domain": "motion",
+  "category": "primitives",
+  "slug": "ShutterFlash",
+  "version": "1.0.0",
+  "tier": "tier-1-universal",
+  "hasProgressProp": true,
+  "styling": {
+    "cssVariables": [
+      "--cap-flash-white"
+    ]
+  },
+  "capabilities": {
+    "zeroGsap": true,
+    "zeroBrandIp": true,
+    "deterministic": true
+  }
+}

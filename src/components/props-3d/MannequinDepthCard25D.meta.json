@@ -1,0 +1,74 @@
+{
+  "id": "3d.MannequinDepthCard25D",
+  "name": "MannequinDepthCard25D",
+  "version": "1.0.0",
+  "domain": "3d",
+  "category": "fashion-25d",
+  "tier": "tier-1-universal",
+  "description": "Deterministic 2.5D Fashion Mannequin Depth Card supporting Vanikya multi-plane parallax layers and Depth Anything V2 128x128 displacement mesh with CAD silhouette proportions and 360-degree turntable ring.",
+  "hasProgressProp": true,
+  "boundingBox": {
+    "x": 1.6,
+    "y": 2.45,
+    "z": 0.6
+  },
+  "pivots": {
+    "groundBase": [0, 0, 0],
+    "cardCenter": [0, 1.15, 0],
+    "turntableCenter": [0, 0.01, 0]
+  },
+  "sockets": {
+    "garmentFrontAnchor": [0, 1.15, 0.02],
+    "silhouetteBackAnchor": [0, 1.15, -0.04],
+    "groundShadowTarget": [0, 0, 0]
+  },
+  "immutable_inputs": {
+    "props_allowed": [
+      "progress",
+      "maxTiltDeg",
+      "tiltXDeg",
+      "mode",
+      "layers",
+      "garmentTextureUrl",
+      "depthMapUrl",
+      "displacementScale",
+      "bodyType",
+      "accentColor",
+      "showTurntableRing",
+      "pbr",
+      "position",
+      "rotation",
+      "scale",
+      "visible"
+    ]
+  },
+  "defaults": {
+    "progress": 0,
+    "maxTiltDeg": 25,
+    "tiltXDeg": 11,
+    "mode": "displacement",
+    "displacementScale": 0.35,
+    "bodyType": "standard",
+    "accentColor": "var(--cap-accent-indigo, #5322FF)",
+    "showTurntableRing": true
+  },
+  "color_tokens_used": [
+    "--cap-accent-indigo"
+  ],
+  "tags": [
+    "mannequin",
+    "2.5d",
+    "depth-map",
+    "parallax",
+    "fashion",
+    "vanikya",
+    "depth-anything-v2"
+  ],
+  "capabilities": {
+    "zeroGsap": true,
+    "zeroCanvas": true,
+    "zeroBrandIp": true,
+    "deterministicProgressOnly": true,
+    "dualMode25D": true
+  }
+}

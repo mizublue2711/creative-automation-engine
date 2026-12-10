@@ -1,0 +1,17 @@
+{
+  "id": "motion.HandheldShake",
+  "domain": "motion",
+  "category": "primitives",
+  "slug": "HandheldShake",
+  "version": "1.0.0",
+  "tier": "tier-1-universal",
+  "hasProgressProp": true,
+  "styling": {
+    "cssVariables": []
+  },
+  "capabilities": {
+    "zeroGsap": true,
+    "zeroBrandIp": true,
+    "deterministic": true
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "creative-automation-engine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Deterministic Fortress × Dual-Track Multi-Brand Creative Automation Engine",
+  "scripts": {
+    "new-brand": "node scripts/new_brand.mjs",
+    "validate": "tsx scripts/validate_configs.ts",
+    "qa:assets": "python3 scripts/qa_asset_auditor.py",
+    "qa:layout": "node scripts/layout_qa_probe.mjs",
+    "render:gated": "bash scripts/render_master_gated.sh",
+    "render:videos": "bash scripts/render_all_videos.sh",
+    "render:graphics": "bash scripts/render_all_graphics.sh",
+    "package": "bash scripts/package_deliverables.sh",
+    "build": "remotion bundle",
+    "preview": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^8.18.0",
+    "@remotion/cli": "^4.0.260",
+    "@remotion/three": "4.0.548",
+    "@types/three": "^0.169.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.260",
+    "three": "^0.169.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.1",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "wrangler": "^4.171.1"
+  }
+}

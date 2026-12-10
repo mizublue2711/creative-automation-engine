@@ -1,0 +1,19 @@
+{
+  "width": 3840,
+  "height": 1646,
+  "variant": "editorial",
+  "brandName": "Creative Engine",
+  "title": "Creative Automation Engine",
+  "subtitle": "Deterministic Multi-Ratio Ad & Graphic Pipeline",
+  "brandColor": "#5322FF",
+  "phoneLabels": [
+    "Batch Render",
+    "Creative Engine",
+    "Auto Safe-Zones"
+  ],
+  "featureBadges": [
+    "AI Video",
+    "AI Lighting",
+    "Batch Export"
+  ]
+}

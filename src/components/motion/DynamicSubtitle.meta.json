@@ -1,0 +1,23 @@
+{
+  "id": "motion.DynamicSubtitle",
+  "domain": "motion",
+  "category": "typography-effects",
+  "slug": "DynamicSubtitle",
+  "version": "1.0.0",
+  "tier": "tier-1-universal",
+  "hasProgressProp": true,
+  "styling": {
+    "cssVariables": [
+      "--cap-font-display",
+      "--cap-text-primary",
+      "--cap-accent-cyan",
+      "--cap-bg-surface",
+      "--cap-radius-md"
+    ]
+  },
+  "capabilities": {
+    "zeroGsap": true,
+    "zeroBrandIp": true,
+    "deterministic": true
+  }
+}

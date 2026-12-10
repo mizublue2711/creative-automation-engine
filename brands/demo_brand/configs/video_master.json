@@ -1,0 +1,88 @@
+{
+  "id": "demo_brand-master-9x16",
+  "brandName": "Demo Brand",
+  "seasonalTheme": "none",
+  "aspectRatio": "9:16",
+  "fps": 30,
+  "durationInFrames": 690,
+  "brandColor": "#5322FF",
+  "subtitles": [
+    {
+      "startFrame": 0,
+      "endFrame": 90,
+      "text": "Demo Brand creative automation"
+    }
+  ],
+  "hook": {
+    "type": "ugc_talking",
+    "emmaHookVideoUrl": "brands/demo_brand/assets/hook.mp4",
+    "averyEnterVideoUrl": "brands/demo_brand/assets/enter.mp4",
+    "cutFrame": 68,
+    "alertCard": {
+      "title": "Demo Brand Alert",
+      "message": "Replace with campaign hook message",
+      "metricValue": "100%",
+      "badgeText": "NEW"
+    },
+    "marqueeText": "DEMO BRAND",
+    "audioUrl": "brands/demo_brand/assets/vo_hook.mp3",
+    "plateMuted": true
+  },
+  "workflow": {
+    "bedroomSnapVideoUrl": "brands/demo_brand/assets/snap.mp4",
+    "tapLogoVideoUrl": "brands/demo_brand/assets/tap.mp4",
+    "cutFrame": 64,
+    "shutterFlashFrame": 42,
+    "tapButtonLabel": "TRY NOW",
+    "selectedTemplateName": "Demo Brand Preset",
+    "tapImpactFrame": 22,
+    "tapNormX": 0.5,
+    "tapNormY": 0.5,
+    "zoomStartFrame": 90,
+    "plateMuted": true
+  },
+  "lookbook": {
+    "observingCanvasVideoUrl": "brands/demo_brand/assets/canvas.mp4",
+    "baseSnapshotUrl": "brands/demo_brand/assets/snapshot.png",
+    "acceptButtonLabel": "ACCEPT",
+    "bodyType": "standard",
+    "items": [
+      {
+        "outfitName": "Look 1",
+        "plateUrl": "brands/demo_brand/assets/look_1.png",
+        "poseDescription": "Front pose",
+        "subtitleText": "Look 1"
+      },
+      {
+        "outfitName": "Look 2",
+        "plateUrl": "brands/demo_brand/assets/look_2.png",
+        "poseDescription": "Side pose",
+        "subtitleText": "Look 2"
+      },
+      {
+        "outfitName": "Look 3",
+        "plateUrl": "brands/demo_brand/assets/look_3.png",
+        "poseDescription": "Walk pose",
+        "subtitleText": "Look 3"
+      },
+      {
+        "outfitName": "Look 4",
+        "plateUrl": "brands/demo_brand/assets/look_4.png",
+        "poseDescription": "Hero pose",
+        "subtitleText": "Look 4"
+      }
+    ],
+    "plateMuted": true
+  },
+  "outro": {
+    "dinerVideoUrl": "brands/demo_brand/assets/outro.mp4",
+    "appName": "Demo Brand",
+    "tagline": "AI STUDIO",
+    "seasonalTheme": "none",
+    "appIconUrl": "brands/demo_brand/assets/icon.png",
+    "overlayOpacity": 0.8,
+    "overlayStartFrame": 24,
+    "brandColor": "#5322FF",
+    "plateMuted": true
+  }
+}

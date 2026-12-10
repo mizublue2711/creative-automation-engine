@@ -1,0 +1,19 @@
+{
+  "id": "motion.TextAsMask",
+  "domain": "motion",
+  "category": "typography-effects",
+  "slug": "TextAsMask",
+  "version": "1.0.0",
+  "tier": "tier-1-universal",
+  "hasProgressProp": true,
+  "styling": {
+    "cssVariables": [
+      "--cap-font-headline"
+    ]
+  },
+  "capabilities": {
+    "zeroGsap": true,
+    "zeroBrandIp": true,
+    "deterministic": true
+  }
+}
